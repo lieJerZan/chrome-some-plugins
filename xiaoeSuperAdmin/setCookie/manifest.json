@@ -1,0 +1,26 @@
+{
+  "name": "O端修改token插件",
+  "version": "1.0",
+  "description": "用于修改小鹅通o端token的插件",
+  "manifest_version": 3,
+  "icons": {
+    "16": "images/icon.png",
+    "48": "images/icon.png",
+    "128": "images/icon.png"
+  },
+  "action": {
+    "default_icon": "images/icon.png",
+    "default_title": "O端token修改插件",
+    "default_popup": "src/popup.html"
+  },
+  "host_permissions": [
+    "https://super.xiaoe-tech.com/*"
+  ],
+  "permissions": [
+    "cookies",
+    "tabs",
+    "activeTab",
+    "storage",
+    "notifications"
+  ]
+}

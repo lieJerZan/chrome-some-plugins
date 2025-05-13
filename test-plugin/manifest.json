@@ -1,0 +1,22 @@
+{
+  "name": "chrome插件",
+  "version": "1.0",
+  "description": "用于测试的Chrome插件",
+  "manifest_version": 3,
+  "action": {
+    "default_icon": "images/test_icon.png",
+    "default_title": "测试插件",
+    "default_popup": "src/popup.html"
+  },
+  "host_permissions": [
+    "https://super.xiaoe-tech.com/*",
+    "https://juejin.cn/*"
+  ],
+  "permissions": [
+    "cookies",
+    "tabs",
+    "activeTab",
+    "storage",
+    "notifications"
+  ]
+}
