@@ -1,0 +1,23 @@
+{
+  "name": "登录网页UA更改",
+  "version": "1.0",
+  "description": "根据路径动态切换不同的UA（目前主要作用：小鹅通H5登录时不需要更改模拟ua也能进入扫码界面）",
+  "manifest_version": 3,
+  "icons": {
+    "16": "images/icon.png",
+    "48": "images/icon.png",
+    "128": "images/icon.png"
+  },
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "host_permissions": [
+    "*://*/*"
+  ],
+  "permissions": [
+    "declarativeNetRequest",
+    "webRequest",
+    "storage",
+    "scripting"
+  ]
+}
